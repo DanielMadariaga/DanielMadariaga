@@ -2,36 +2,53 @@
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00B4D8&center=true&vCenter=true&width=500&lines=Full+Stack+Developer;React+%7C+Node.js+%7C+.NET+Core;Building+Scalable+Digital+Products)
 
-Desarrollador Full Stack apasionado por construir aplicaciones web y móviles robustas, eficientes y de alto rendimiento. Mi enfoque combina la precisión del desarrollo Frontend moderno con arquitecturas Backend sólidas, optimizando cada proceso mediante herramientas avanzadas de IA para acelerar entregas y mantener la más alta calidad de código.
+Desarrollador Full Stack apasionado por construir aplicaciones web y móviles robustas, eficientes y de alto rendimiento[cite: 1]. Mi enfoque combina la precisión del desarrollo Frontend moderno con arquitecturas Backend sólidas, optimizando cada proceso mediante herramientas avanzadas de IA para acelerar entregas y mantener la más alta calidad de código[cite: 1].
 
 ---
 
 ### 🚀 Sobre mí
 
-- 💼 **Full Stack Developer** en **Idonea Tech Solutions** (Ecuador / Remoto)
-- 🎓 **Técnico Superior en Informática** (IUTA)
-- 📍 **Ubicación:** Caracas, Venezuela
-- ⚡ **Enfoque actual:** Integración de asistentes de IA (*Claude Code, Cursor, Antigravity*) en el flujo de desarrollo moderno, código limpio y desarrollo de APIs RESTful escalables.
-- 🤝 **Liderazgo:** Experiencia gestionando equipos técnicos y liderando proyectos of software bajo metodologías ágiles (*Scrum*).
+- 💼 **Full Stack Developer** en **Idonea Tech Solutions** (Ecuador / Remoto)[cite: 1]
+- 🎓 **Técnico Superior en Informática** (IUTA)[cite: 1]
+- 📍 **Ubicación:** Caracas, Venezuela[cite: 1]
+- ⚡ **Enfoque actual:** Integración de asistentes de IA (*Claude Code, Cursor, Antigravity*) en el flujo de desarrollo moderno, código limpio y desarrollo de APIs RESTful escalables[cite: 1].
+- 🤝 **Liderazgo:** Experiencia gestionando equipos técnicos y liderando proyectos de software bajo metodologías ágiles (*Scrum*)[cite: 1].
 
 ---
 
 ### 🛠️ Tech Stack & Herramientas
 
 #### **Frontend**
-![Frontend](https://skillicons.dev/icons?i=react,ts,js,vite,tailwind,html,css,sass&theme=dark)
+<a href="https://react.dev"><img src="https://skillicons.dev/icons?i=react&theme=dark" alt="React" /></a>
+<a href="https://www.typescriptlang.org"><img src="https://skillicons.dev/icons?i=ts&theme=dark" alt="TypeScript" /></a>
+<a href="https://developer.mozilla.org/es/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js&theme=dark" alt="JavaScript" /></a>
+<a href="https://vitejs.dev"><img src="https://skillicons.dev/icons?i=vite&theme=dark" alt="Vite" /></a>
+<a href="https://tailwindcss.com"><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" alt="Tailwind CSS" /></a>
+<a href="https://developer.mozilla.org/es/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html&theme=dark" alt="HTML5" /></a>
+<a href="https://developer.mozilla.org/es/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css&theme=dark" alt="CSS3" /></a>
+<a href="https://sass-lang.com"><img src="https://skillicons.dev/icons?i=sass&theme=dark" alt="Sass" /></a>
 
 #### **Backend & Bases de Datos**
-![Backend](https://skillicons.dev/icons?i=nodejs,express,dotnet,cs,mongodb,postgres,sqlite&theme=dark)
+<a href="https://nodejs.org"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" alt="Node.js" /></a>
+<a href="https://expressjs.com"><img src="https://skillicons.dev/icons?i=express&theme=dark" alt="Express" /></a>
+<a href="https://dotnet.microsoft.com"><img src="https://skillicons.dev/icons?i=dotnet&theme=dark" alt=".NET Core" /></a>
+<a href="https://docs.microsoft.com/dotnet/csharp"><img src="https://skillicons.dev/icons?i=cs&theme=dark" alt="C#" /></a>
+<a href="https://www.mongodb.com"><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" alt="MongoDB" /></a>
+<a href="https://www.postgresql.org"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" alt="PostgreSQL" /></a>
+<a href="https://www.sqlite.org"><img src="https://skillicons.dev/icons?i=sqlite&theme=dark" alt="SQLite" /></a>
 
 #### **DevOps, Nube & Herramientas**
-![Tools](https://skillicons.dev/icons?i=git,github,vercel,firebase,docker&theme=dark)
+<a href="https://git-scm.com"><img src="https://skillicons.dev/icons?i=git&theme=dark" alt="Git" /></a>
+<a href="https://github.com"><img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" /></a>
+<a href="https://vercel.com"><img src="https://skillicons.dev/icons?i=vercel&theme=dark" alt="Vercel" /></a>
+<a href="https://firebase.google.com"><img src="https://skillicons.dev/icons?i=firebase&theme=dark" alt="Firebase" /></a>
+<a href="https://www.docker.com"><img src="https://skillicons.dev/icons?i=docker&theme=dark" alt="Docker" /></a>
 
 #### **Productividad & IA Workflow**
-[![Claude](https://img.shields.io/badge/Claude_Code-D97706?style=for-the-badge&logo=anthropic&logoColor=white)](https://anthropic.com)
+[![Claude Code](https://img.shields.io/badge/Claude_Code-D97706?style=for-the-badge&logo=anthropic&logoColor=white)](https://anthropic.com)
 [![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white)](https://cursor.com)
 [![AI Agents](https://img.shields.io/badge/AI_Agents-00B4D8?style=for-the-badge&logo=openai&logoColor=white)](https://openai.com)
-[![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-7C3AED?style=for-the-badge&logo=codeforces&logoColor=white)](#)
+[![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-7C3AED?style=for-for-the-badge&logo=codeforces&logoColor=white)](#)
 
 ---
 
@@ -40,30 +57,28 @@ Desarrollador Full Stack apasionado por construir aplicaciones web y móviles ro
 | Proyecto | Descripción | Stack |
 | :--- | :--- | :--- |
 | **IdoneaTech** | Plataforma para transformar la presencia digital en un producto de alto rendimiento. | `React` • `TypeScript` • `Tailwind CSS` • `Vite` |
-| **Charcutas y Más** | Plataforma E-commerce intuitiva y escalable para la gestión y venta de productos. | `React` • `Node.js` • `Express` • `MongoDB` |
+| **Charcutas y Más** | Plataforma E-commerce intuitiva y escalable para la gestión y venta de productos. | `React` • `Node.js` • `Express` • `MongoDB` • `Firebase` |
 
 ---
 
 ### 💼 Experiencia Profesional
 
-- **Full Stack Developer** @ **Idonea Tech Solutions** *(Julio 2025 - Presente)*
-  - Arquitecturas web dinámicas y modulares utilizando React, TypeScript, Node.js y .NET Core.
-  - Optimización del ciclo de desarrollo con herramientas de Inteligencia Artificial.
-- **Prácticas en Gerencia de Proyectos Tecnológicos** @ **NEXUS PRX** *(Octubre 2024 - Junio 2025)*
-  - Coordinación de equipos técnicos, mitigación de riesgos y supervisión de la calidad de código.
+- **Full Stack Developer** @ **IdoneaTech** *(Julio 2025 - Presente)*[cite: 1]
+  - Diseño y desarrollo de arquitecturas web dinámicas y modulares utilizando React, TypeScript, Node.js y .NET Core[cite: 1].
+  - Construcción y consumo de APIs RESTful eficientes y seguras para garantizar comunicación fluida cliente-servidor[cite: 1].
+  - Optimización del ciclo de desarrollo e implementación de lógica mediante asistentes de IA (*Cursor, Claude Code, Antigravity*)[cite: 1].
+  - Colaboración en equipos ágiles garantizando código limpio y entregas continuas en los plazos establecidos[cite: 1].
 
----
-
-### 📊 GitHub Stats
-
-![Daniel's GitHub Stats](https://github-readme-stats.vercel.app/api?username=daniel-b-madariaga&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=daniel-b-madariaga&layout=compact&theme=tokyonight&hide_border=true)
+- **Prácticas en Gerencia de Proyectos Tecnológicos** @ **NEXUS PRX** *(Octubre 2024 - Junio 2025)*[cite: 1]
+  - Liderazgo y coordinación de equipos técnicos en el desarrollo de soluciones de software escalables[cite: 1].
+  - Definición del alcance del proyecto, gestión de requerimientos, asignación de recursos y mitigación de riesgos[cite: 1].
+  - Enlace entre stakeholders y el equipo de ingeniería para traducir necesidades de negocio en especificaciones técnicas[cite: 1].
+  - Supervisión de revisiones de código y aseguramiento de buenas prácticas antes del despliegue a producción[cite: 1].
 
 ---
 
 ### 📫 Conéctate conmigo
 
-<a href="https://github.com/daniel-b-madariaga"><img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" /></a>
 <a href="https://linkedin.com/in/daniel-b-madariaga"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" alt="LinkedIn" /></a>
 <a href="mailto:danielmadariaga2711@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" alt="Gmail" /></a>
-<a href="https://x.com"><img src="https://skillicons.dev/icons?i=twitter&theme=dark" alt="Twitter/X" /></a>
+<a href="https://github.com/daniel-b-madariaga"><img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" /></a>
