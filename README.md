@@ -8,10 +8,10 @@ Desarrollador Full Stack apasionado por construir aplicaciones web y móviles ro
 
 ### 🚀 Sobre mí
 
-- 💼 **Full Stack Developer** en **Idonea Tech Solutions** (Ecuador / Remoto)
+- 💼 **Full Stack Developer** en **IdoneaTech** (Ecuador / Remoto)
 - 🎓 **Técnico Superior en Informática** (IUTA)
-- 📍 **Ubicación:** Caracas, Venezuela
-- ⚡ **Enfoque actual:** Integración de asistentes de IA (*Claude Code, Cursor, Antigravity*) en el flujo de desarrollo moderno, código limpio y desarrollo de APIs RESTful escalables.
+- 📍 **Ubicación:** Remoto, Venezuela
+- ⚡ **Enfoque actual**: Desarrollo de soluciones web completas (Full Stack) combinando interfaces de usuario intuitivas y de alto rendimiento en el Frontend con servicios Backend eficientes y escalables. Utilizo flujos de trabajo potenciados por IA (Claude Code, Cursor, Antigravity) para acelerar los ciclos de entrega, optimizar la arquitectura del código y mantener los más altos estándares de calidad.
 - 🤝 **Liderazgo:** Experiencia gestionando equipos técnicos y liderando proyectos de software bajo metodologías ágiles (*Scrum*).
 
 ---
