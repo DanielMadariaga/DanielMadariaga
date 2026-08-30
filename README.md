@@ -2,17 +2,17 @@
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00B4D8&center=true&vCenter=true&width=500&lines=Full+Stack+Developer;React+%7C+Node.js+%7C+.NET+Core;Building+Scalable+Digital+Products)
 
-Desarrollador Full Stack apasionado por construir aplicaciones web y móviles robustas, eficientes y de alto rendimiento[cite: 1]. Mi enfoque combina la precisión del desarrollo Frontend moderno con arquitecturas Backend sólidas, optimizando cada proceso mediante herramientas avanzadas de IA para acelerar entregas y mantener la más alta calidad de código[cite: 1].
+Desarrollador Full Stack apasionado por construir aplicaciones web y móviles robustas, eficientes y de alto rendimiento. Mi enfoque combina la precisión del desarrollo Frontend moderno con arquitecturas Backend sólidas, optimizando cada proceso mediante herramientas avanzadas de IA para acelerar entregas y mantener la más alta calidad de código.
 
 ---
 
 ### 🚀 Sobre mí
 
-- 💼 **Full Stack Developer** en **Idonea Tech Solutions** (Ecuador / Remoto)[cite: 1]
-- 🎓 **Técnico Superior en Informática** (IUTA)[cite: 1]
-- 📍 **Ubicación:** Caracas, Venezuela[cite: 1]
-- ⚡ **Enfoque actual:** Integración de asistentes de IA (*Claude Code, Cursor, Antigravity*) en el flujo de desarrollo moderno, código limpio y desarrollo de APIs RESTful escalables[cite: 1].
-- 🤝 **Liderazgo:** Experiencia gestionando equipos técnicos y liderando proyectos de software bajo metodologías ágiles (*Scrum*)[cite: 1].
+- 💼 **Full Stack Developer** en **Idonea Tech Solutions** (Ecuador / Remoto)
+- 🎓 **Técnico Superior en Informática** (IUTA)
+- 📍 **Ubicación:** Caracas, Venezuela
+- ⚡ **Enfoque actual:** Integración de asistentes de IA (*Claude Code, Cursor, Antigravity*) en el flujo de desarrollo moderno, código limpio y desarrollo de APIs RESTful escalables.
+- 🤝 **Liderazgo:** Experiencia gestionando equipos técnicos y liderando proyectos de software bajo metodologías ágiles (*Scrum*).
 
 ---
 
@@ -48,7 +48,7 @@ Desarrollador Full Stack apasionado por construir aplicaciones web y móviles ro
 [![Claude Code](https://img.shields.io/badge/Claude_Code-D97706?style=for-the-badge&logo=anthropic&logoColor=white)](https://anthropic.com)
 [![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white)](https://cursor.com)
 [![AI Agents](https://img.shields.io/badge/AI_Agents-00B4D8?style=for-the-badge&logo=openai&logoColor=white)](https://openai.com)
-[![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-7C3AED?style=for-for-the-badge&logo=codeforces&logoColor=white)](#)
+[![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-7C3AED?style=for-the-badge&logo=codeforces&logoColor=white)](#)
 
 ---
 
@@ -63,17 +63,17 @@ Desarrollador Full Stack apasionado por construir aplicaciones web y móviles ro
 
 ### 💼 Experiencia Profesional
 
-- **Full Stack Developer** @ **IdoneaTech** *(Julio 2025 - Presente)*[cite: 1]
-  - Diseño y desarrollo de arquitecturas web dinámicas y modulares utilizando React, TypeScript, Node.js y .NET Core[cite: 1].
-  - Construcción y consumo de APIs RESTful eficientes y seguras para garantizar comunicación fluida cliente-servidor[cite: 1].
-  - Optimización del ciclo de desarrollo e implementación de lógica mediante asistentes de IA (*Cursor, Claude Code, Antigravity*)[cite: 1].
-  - Colaboración en equipos ágiles garantizando código limpio y entregas continuas en los plazos establecidos[cite: 1].
+- **Full Stack Developer** @ **IdoneaTech** *(Julio 2025 - Presente)*
+  - Diseño y desarrollo de arquitecturas web dinámicas y modulares utilizando React, TypeScript, Node.js y .NET Core.
+  - Construcción y consumo de APIs RESTful eficientes y seguras para garantizar comunicación fluida cliente-servidor.
+  - Optimización del ciclo de desarrollo e implementación de lógica mediante asistentes de IA (*Cursor, Claude Code, Antigravity*).
+  - Colaboración en equipos ágiles garantizando código limpio y entregas continuas en los plazos establecidos.
 
-- **Prácticas en Gerencia de Proyectos Tecnológicos** @ **NEXUS PRX** *(Octubre 2024 - Junio 2025)*[cite: 1]
-  - Liderazgo y coordinación de equipos técnicos en el desarrollo de soluciones de software escalables[cite: 1].
-  - Definición del alcance del proyecto, gestión de requerimientos, asignación de recursos y mitigación de riesgos[cite: 1].
-  - Enlace entre stakeholders y el equipo de ingeniería para traducir necesidades de negocio en especificaciones técnicas[cite: 1].
-  - Supervisión de revisiones de código y aseguramiento de buenas prácticas antes del despliegue a producción[cite: 1].
+- **Prácticas en Gerencia de Proyectos Tecnológicos** @ **NEXUS PRX** *(Octubre 2024 - Junio 2025)*
+  - Liderazgo y coordinación de equipos técnicos en el desarrollo de soluciones de software escalables.
+  - Definición del alcance del proyecto, gestión de requerimientos, asignación de recursos y mitigación de riesgos.
+  - Enlace entre stakeholders y el equipo de ingeniería para traducir necesidades de negocio en especificaciones técnicas.
+  - Supervisión de revisiones de código y aseguramiento de buenas prácticas antes del despliegue a producción.
 
 ---
 
